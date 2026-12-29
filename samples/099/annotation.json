@@ -2073,22 +2073,6 @@
           "offset": 275
         }
       }
-    },
-    {
-      "id": "a62",
-      "ownerId": "s2",
-      "range": {
-        "start": {
-          "line": 6,
-          "column": 21,
-          "offset": 202
-        },
-        "end": {
-          "line": 6,
-          "column": 48,
-          "offset": 229
-        }
-      }
     }
   ],
   "resources": [
@@ -2378,11 +2362,6 @@
       "type": "resource",
       "from": "a6",
       "to": "r6"
-    },
-    {
-      "type": "resource",
-      "from": "a62",
-      "to": "r5"
     },
     {
       "type": "support",
