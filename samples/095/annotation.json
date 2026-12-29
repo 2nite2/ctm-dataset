@@ -944,9 +944,9 @@
       "to": "a1"
     },
     {
-      "type": "reference",
-      "from": "a3",
-      "to": "a1"
+      "type": "support",
+      "from": "a1",
+      "to": "a3"
     },
     {
       "type": "style-match",

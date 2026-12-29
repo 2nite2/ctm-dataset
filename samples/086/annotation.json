@@ -2167,16 +2167,6 @@
       "to": "r3"
     },
     {
-      "type": "reference",
-      "from": "a11",
-      "to": "a22"
-    },
-    {
-      "type": "reference",
-      "from": "a12",
-      "to": "a22"
-    },
-    {
       "type": "resource",
       "from": "a13",
       "to": "r1"

@@ -656,9 +656,9 @@
       "to": "a4"
     },
     {
-      "type": "reference",
-      "from": "a11",
-      "to": "a5"
+      "type": "support",
+      "from": "a5",
+      "to": "a11"
     },
     {
       "type": "binding",
@@ -709,11 +709,6 @@
       "type": "resource",
       "from": "a4",
       "to": "r4"
-    },
-    {
-      "type": "support",
-      "from": "a5",
-      "to": "a11"
     }
   ]
 }

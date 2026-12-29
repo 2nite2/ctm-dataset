@@ -735,11 +735,6 @@
       "type": "reference",
       "from": "a13",
       "to": "a11"
-    },
-    {
-      "type": "reference",
-      "from": "a10",
-      "to": "a1"
     }
   ]
 }

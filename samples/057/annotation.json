@@ -1985,11 +1985,6 @@
     },
     {
       "type": "reference",
-      "from": "a11",
-      "to": "a1"
-    },
-    {
-      "type": "reference",
       "from": "a13",
       "to": "a12"
     }

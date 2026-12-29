@@ -2941,22 +2941,6 @@
       }
     },
     {
-      "id": "a24",
-      "ownerId": "u24",
-      "range": {
-        "start": {
-          "line": 16,
-          "column": 49,
-          "offset": 539
-        },
-        "end": {
-          "line": 16,
-          "column": 53,
-          "offset": 543
-        }
-      }
-    },
-    {
       "id": "a25",
       "ownerId": "u26",
       "range": {
@@ -3661,11 +3645,6 @@
     },
     {
       "type": "reference",
-      "from": "a24",
-      "to": "a18"
-    },
-    {
-      "type": "reference",
       "from": "a25",
       "to": "a18"
     },
@@ -3793,36 +3772,6 @@
       "type": "binding",
       "from": "a16",
       "to": "a47"
-    },
-    {
-      "type": "reference",
-      "from": "a13",
-      "to": "a7"
-    },
-    {
-      "type": "reference",
-      "from": "a14",
-      "to": "a7"
-    },
-    {
-      "type": "reference",
-      "from": "a15",
-      "to": "a7"
-    },
-    {
-      "type": "reference",
-      "from": "a19",
-      "to": "a7"
-    },
-    {
-      "type": "reference",
-      "from": "a22",
-      "to": "a9"
-    },
-    {
-      "type": "reference",
-      "from": "a29",
-      "to": "a9"
     },
     {
       "type": "resource",

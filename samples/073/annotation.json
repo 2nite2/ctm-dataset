@@ -1649,29 +1649,29 @@
       "to": "a6"
     },
     {
-      "type": "reference",
-      "from": "a22",
-      "to": "a7"
+      "type": "support",
+      "from": "a7",
+      "to": "a22"
     },
     {
-      "type": "reference",
-      "from": "a23",
-      "to": "a7"
+      "type": "support",
+      "from": "a7",
+      "to": "a23"
     },
     {
-      "type": "reference",
-      "from": "a24",
-      "to": "a7"
+      "type": "support",
+      "from": "a7",
+      "to": "a24"
     },
     {
-      "type": "reference",
-      "from": "a25",
-      "to": "a7"
+      "type": "support",
+      "from": "a7",
+      "to": "a25"
     },
     {
-      "type": "reference",
-      "from": "a26",
-      "to": "a8"
+      "type": "support",
+      "from": "a8",
+      "to": "a26"
     },
     {
       "type": "reference",
@@ -1777,31 +1777,6 @@
       "type": "reference",
       "from": "a43",
       "to": "a30"
-    },
-    {
-      "type": "support",
-      "from": "a7",
-      "to": "a22"
-    },
-    {
-      "type": "support",
-      "from": "a7",
-      "to": "a23"
-    },
-    {
-      "type": "support",
-      "from": "a7",
-      "to": "a24"
-    },
-    {
-      "type": "support",
-      "from": "a7",
-      "to": "a25"
-    },
-    {
-      "type": "support",
-      "from": "a8",
-      "to": "a26"
     },
     {
       "type": "support",

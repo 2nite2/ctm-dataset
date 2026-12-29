@@ -4073,9 +4073,9 @@
       "to": "a5"
     },
     {
-      "type": "reference",
-      "from": "a98",
-      "to": "a9"
+      "type": "support",
+      "from": "a9",
+      "to": "a98"
     },
     {
       "type": "reference",
@@ -4088,14 +4088,14 @@
       "to": "a8"
     },
     {
-      "type": "reference",
-      "from": "a58",
-      "to": "a12"
+      "type": "support",
+      "from": "a12",
+      "to": "a58"
     },
     {
-      "type": "reference",
-      "from": "a60",
-      "to": "a12"
+      "type": "support",
+      "from": "a12",
+      "to": "a60"
     },
     {
       "type": "binding",
@@ -4438,9 +4438,9 @@
       "to": "a130"
     },
     {
-      "type": "reference",
-      "from": "a131",
-      "to": "a9"
+      "type": "support",
+      "from": "a9",
+      "to": "a131"
     },
     {
       "type": "reference",
@@ -4501,16 +4501,6 @@
       "type": "reference",
       "from": "a141",
       "to": "a142"
-    },
-    {
-      "type": "support",
-      "from": "a9",
-      "to": "a131"
-    },
-    {
-      "type": "support",
-      "from": "a9",
-      "to": "a98"
     }
   ]
 }

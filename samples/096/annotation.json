@@ -2481,38 +2481,6 @@
       }
     },
     {
-      "id": "a48",
-      "ownerId": "u18",
-      "range": {
-        "start": {
-          "line": 62,
-          "column": 35,
-          "offset": 1938
-        },
-        "end": {
-          "line": 62,
-          "column": 39,
-          "offset": 1942
-        }
-      }
-    },
-    {
-      "id": "a49",
-      "ownerId": "u18",
-      "range": {
-        "start": {
-          "line": 62,
-          "column": 68,
-          "offset": 1971
-        },
-        "end": {
-          "line": 62,
-          "column": 80,
-          "offset": 1983
-        }
-      }
-    },
-    {
       "id": "a50",
       "ownerId": "u18",
       "range": {
@@ -2579,22 +2547,6 @@
     {
       "id": "a54",
       "ownerId": "u21",
-      "range": {
-        "start": {
-          "line": 65,
-          "column": 44,
-          "offset": 2193
-        },
-        "end": {
-          "line": 65,
-          "column": 48,
-          "offset": 2197
-        }
-      }
-    },
-    {
-      "id": "a55",
-      "ownerId": "u22",
       "range": {
         "start": {
           "line": 65,
@@ -2981,9 +2933,9 @@
       "to": "a5"
     },
     {
-      "type": "reference",
-      "from": "a24",
-      "to": "a5"
+      "type": "support",
+      "from": "a5",
+      "to": "a24"
     },
     {
       "type": "reference",
@@ -3006,9 +2958,9 @@
       "to": "a7"
     },
     {
-      "type": "reference",
-      "from": "a29",
-      "to": "a7"
+      "type": "support",
+      "from": "a7",
+      "to": "a29"
     },
     {
       "type": "reference",
@@ -3067,11 +3019,6 @@
     },
     {
       "type": "binding",
-      "from": "a49",
-      "to": "a7"
-    },
-    {
-      "type": "binding",
       "from": "a51",
       "to": "a3"
     },
@@ -3089,26 +3036,6 @@
       "type": "binding",
       "from": "a57",
       "to": "a59"
-    },
-    {
-      "type": "reference",
-      "from": "a50",
-      "to": "a48"
-    },
-    {
-      "type": "reference",
-      "from": "a52",
-      "to": "a48"
-    },
-    {
-      "type": "reference",
-      "from": "a54",
-      "to": "a48"
-    },
-    {
-      "type": "reference",
-      "from": "a55",
-      "to": "a48"
     },
     {
       "type": "resource",
@@ -3187,7 +3114,7 @@
     },
     {
       "type": "reference",
-      "from": "a55",
+      "from": "a54",
       "to": "a50"
     },
     {
@@ -3202,18 +3129,8 @@
     },
     {
       "type": "support",
-      "from": "a5",
-      "to": "a24"
-    },
-    {
-      "type": "support",
       "from": "a7",
       "to": "a31"
-    },
-    {
-      "type": "support",
-      "from": "a7",
-      "to": "a29"
     }
   ]
 }

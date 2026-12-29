@@ -1711,9 +1711,9 @@
       "to": "a8"
     },
     {
-      "type": "reference",
-      "from": "a27",
-      "to": "a9"
+      "type": "support",
+      "from": "a9",
+      "to": "a27"
     },
     {
       "type": "reference",
@@ -1721,9 +1721,9 @@
       "to": "a10"
     },
     {
-      "type": "reference",
-      "from": "a28",
-      "to": "a9"
+      "type": "support",
+      "from": "a9",
+      "to": "a28"
     },
     {
       "type": "reference",
@@ -1799,16 +1799,6 @@
       "type": "mapping",
       "from": "a36",
       "to": "a11"
-    },
-    {
-      "type": "support",
-      "from": "a9",
-      "to": "a27"
-    },
-    {
-      "type": "support",
-      "from": "a9",
-      "to": "a28"
     }
   ]
 }

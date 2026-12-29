@@ -887,22 +887,6 @@
       }
     },
     {
-      "id": "a18",
-      "ownerId": "u15",
-      "range": {
-        "start": {
-          "line": 35,
-          "column": 47,
-          "offset": 969
-        },
-        "end": {
-          "line": 35,
-          "column": 58,
-          "offset": 980
-        }
-      }
-    },
-    {
       "id": "a19",
       "ownerId": "u15",
       "range": {
@@ -1109,11 +1093,6 @@
       "type": "binding",
       "from": "a15",
       "to": "a2"
-    },
-    {
-      "type": "binding",
-      "from": "a18",
-      "to": "a5"
     },
     {
       "type": "reference",

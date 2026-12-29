@@ -793,9 +793,9 @@
       "to": "a11"
     },
     {
-      "type": "reference",
-      "from": "a12",
-      "to": "a11"
+      "type": "support",
+      "from": "a11",
+      "to": "a12"
     },
     {
       "type": "reference",
@@ -841,11 +841,6 @@
       "type": "resource",
       "from": "a3",
       "to": "r3"
-    },
-    {
-      "type": "support",
-      "from": "a11",
-      "to": "a12"
     }
   ]
 }

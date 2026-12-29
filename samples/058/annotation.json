@@ -3561,9 +3561,9 @@
       "to": "a21"
     },
     {
-      "type": "reference",
-      "from": "a63",
-      "to": "a21"
+      "type": "support",
+      "from": "a21",
+      "to": "a63"
     },
     {
       "type": "reference",
@@ -3571,9 +3571,9 @@
       "to": "a21"
     },
     {
-      "type": "reference",
-      "from": "a65",
-      "to": "a22"
+      "type": "support",
+      "from": "a22",
+      "to": "a65"
     },
     {
       "type": "reference",
@@ -3581,9 +3581,9 @@
       "to": "a22"
     },
     {
-      "type": "reference",
-      "from": "a67",
-      "to": "a22"
+      "type": "support",
+      "from": "a22",
+      "to": "a67"
     },
     {
       "type": "reference",
@@ -3596,9 +3596,9 @@
       "to": "a23"
     },
     {
-      "type": "reference",
-      "from": "a70",
-      "to": "a23"
+      "type": "support",
+      "from": "a23",
+      "to": "a70"
     },
     {
       "type": "reference",
@@ -3977,21 +3977,6 @@
     },
     {
       "type": "support",
-      "from": "a22",
-      "to": "a65"
-    },
-    {
-      "type": "support",
-      "from": "a22",
-      "to": "a67"
-    },
-    {
-      "type": "support",
-      "from": "a21",
-      "to": "a63"
-    },
-    {
-      "type": "support",
       "from": "a20",
       "to": "a71"
     },
@@ -4069,11 +4054,6 @@
       "type": "support",
       "from": "a23",
       "to": "a90"
-    },
-    {
-      "type": "support",
-      "from": "a23",
-      "to": "a70"
     }
   ]
 }

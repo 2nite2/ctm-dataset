@@ -3771,9 +3771,9 @@
       "to": "a21"
     },
     {
-      "type": "reference",
-      "from": "a26",
-      "to": "a21"
+      "type": "support",
+      "from": "a21",
+      "to": "a26"
     },
     {
       "type": "binding",
@@ -4029,11 +4029,6 @@
       "type": "resource",
       "from": "a80",
       "to": "r6"
-    },
-    {
-      "type": "support",
-      "from": "a21",
-      "to": "a26"
     }
   ]
 }

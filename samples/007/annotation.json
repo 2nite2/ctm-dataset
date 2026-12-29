@@ -2590,9 +2590,9 @@
       "to": "a5"
     },
     {
-      "type": "reference",
-      "from": "a28",
-      "to": "a4"
+      "type": "support",
+      "from": "a4",
+      "to": "a28"
     },
     {
       "type": "resource",
@@ -2683,11 +2683,6 @@
       "type": "reference",
       "from": "a53",
       "to": "a52"
-    },
-    {
-      "type": "support",
-      "from": "a4",
-      "to": "a28"
     }
   ]
 }

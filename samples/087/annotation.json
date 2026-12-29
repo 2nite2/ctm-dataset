@@ -1554,9 +1554,9 @@
       "to": "a15"
     },
     {
-      "type": "reference",
-      "from": "a16",
-      "to": "a11"
+      "type": "support",
+      "from": "a11",
+      "to": "a16"
     },
     {
       "type": "reference",
@@ -1564,9 +1564,9 @@
       "to": "a17"
     },
     {
-      "type": "reference",
-      "from": "a18",
-      "to": "a12"
+      "type": "support",
+      "from": "a12",
+      "to": "a18"
     },
     {
       "type": "reference",
@@ -1574,14 +1574,14 @@
       "to": "a19"
     },
     {
-      "type": "reference",
-      "from": "a20",
-      "to": "a10"
+      "type": "support",
+      "from": "a10",
+      "to": "a20"
     },
     {
-      "type": "reference",
-      "from": "a21",
-      "to": "a13"
+      "type": "support",
+      "from": "a13",
+      "to": "a21"
     },
     {
       "type": "reference",
@@ -1692,26 +1692,6 @@
       "type": "resource",
       "from": "a1",
       "to": "r1"
-    },
-    {
-      "type": "support",
-      "from": "a11",
-      "to": "a16"
-    },
-    {
-      "type": "support",
-      "from": "a12",
-      "to": "a18"
-    },
-    {
-      "type": "support",
-      "from": "a10",
-      "to": "a20"
-    },
-    {
-      "type": "support",
-      "from": "a13",
-      "to": "a21"
     }
   ]
 }

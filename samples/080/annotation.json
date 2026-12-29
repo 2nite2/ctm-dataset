@@ -1426,14 +1426,14 @@
       "to": "a2"
     },
     {
-      "type": "reference",
-      "from": "a12",
-      "to": "a4"
+      "type": "support",
+      "from": "a4",
+      "to": "a12"
     },
     {
-      "type": "reference",
-      "from": "a13",
-      "to": "a2"
+      "type": "support",
+      "from": "a2",
+      "to": "a13"
     },
     {
       "type": "reference",
@@ -1446,9 +1446,9 @@
       "to": "a4"
     },
     {
-      "type": "reference",
-      "from": "a16",
-      "to": "a4"
+      "type": "support",
+      "from": "a4",
+      "to": "a16"
     },
     {
       "type": "style-match",
@@ -1491,9 +1491,9 @@
       "to": "a4"
     },
     {
-      "type": "reference",
-      "from": "a27",
-      "to": "a4"
+      "type": "support",
+      "from": "a4",
+      "to": "a27"
     },
     {
       "type": "resource",
@@ -1504,26 +1504,6 @@
       "type": "resource",
       "from": "a29",
       "to": "r1"
-    },
-    {
-      "type": "support",
-      "from": "a4",
-      "to": "a12"
-    },
-    {
-      "type": "support",
-      "from": "a4",
-      "to": "a27"
-    },
-    {
-      "type": "support",
-      "from": "a4",
-      "to": "a16"
-    },
-    {
-      "type": "support",
-      "from": "a2",
-      "to": "a13"
     }
   ]
 }
