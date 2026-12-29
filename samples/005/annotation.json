@@ -17,7 +17,7 @@
             "end": {
               "line": 5,
               "column": 12,
-              "offset": 92
+              "offset": 88
             }
           },
           "kind": "documentSymbol"
@@ -33,7 +33,7 @@
             "end": {
               "line": 5,
               "column": 1,
-              "offset": 81
+              "offset": 77
             }
           },
           "kind": "block"
@@ -44,12 +44,12 @@
             "start": {
               "line": 2,
               "column": 3,
-              "offset": 14
+              "offset": 13
             },
             "end": {
               "line": 4,
               "column": 9,
-              "offset": 79
+              "offset": 76
             }
           },
           "kind": "element"
@@ -60,12 +60,12 @@
             "start": {
               "line": 3,
               "column": 5,
-              "offset": 39
+              "offset": 37
             },
             "end": {
               "line": 3,
               "column": 35,
-              "offset": 69
+              "offset": 67
             }
           },
           "kind": "element"
@@ -76,12 +76,12 @@
             "start": {
               "line": 3,
               "column": 9,
-              "offset": 43
+              "offset": 41
             },
             "end": {
               "line": 3,
               "column": 30,
-              "offset": 64
+              "offset": 62
             }
           },
           "kind": "text"

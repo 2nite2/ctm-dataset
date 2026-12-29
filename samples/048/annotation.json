@@ -12,12 +12,12 @@
             "start": {
               "line": 7,
               "column": 1,
-              "offset": 102
+              "offset": 96
             },
             "end": {
               "line": 22,
               "column": 12,
-              "offset": 651
+              "offset": 630
             }
           },
           "kind": "documentSymbol"
@@ -28,12 +28,12 @@
             "start": {
               "line": 7,
               "column": 11,
-              "offset": 112
+              "offset": 106
             },
             "end": {
               "line": 22,
               "column": 1,
-              "offset": 640
+              "offset": 619
             }
           },
           "kind": "block"
@@ -44,12 +44,12 @@
             "start": {
               "line": 8,
               "column": 5,
-              "offset": 118
+              "offset": 111
             },
             "end": {
               "line": 21,
               "column": 15,
-              "offset": 638
+              "offset": 618
             }
           },
           "kind": "element"
@@ -60,12 +60,12 @@
             "start": {
               "line": 9,
               "column": 9,
-              "offset": 164
+              "offset": 156
             },
             "end": {
               "line": 20,
               "column": 15,
-              "offset": 622
+              "offset": 603
             }
           },
           "kind": "element"
@@ -76,12 +76,12 @@
             "start": {
               "line": 10,
               "column": 13,
-              "offset": 213
+              "offset": 204
             },
             "end": {
               "line": 12,
               "column": 18,
-              "offset": 308
+              "offset": 297
             }
           },
           "kind": "element"
@@ -92,12 +92,12 @@
             "start": {
               "line": 10,
               "column": 43,
-              "offset": 243
+              "offset": 234
             },
             "end": {
               "line": 12,
               "column": 13,
-              "offset": 303
+              "offset": 292
             }
           },
           "kind": "text"
@@ -108,12 +108,12 @@
             "start": {
               "line": 13,
               "column": 13,
-              "offset": 322
+              "offset": 310
             },
             "end": {
               "line": 16,
               "column": 17,
-              "offset": 473
+              "offset": 458
             }
           },
           "kind": "element"
@@ -124,12 +124,12 @@
             "start": {
               "line": 13,
               "column": 34,
-              "offset": 343
+              "offset": 331
             },
             "end": {
               "line": 16,
               "column": 13,
-              "offset": 469
+              "offset": 454
             }
           },
           "kind": "text"
@@ -140,12 +140,12 @@
             "start": {
               "line": 17,
               "column": 13,
-              "offset": 487
+              "offset": 471
             },
             "end": {
               "line": 19,
               "column": 22,
-              "offset": 606
+              "offset": 588
             }
           },
           "kind": "element"
@@ -156,12 +156,12 @@
             "start": {
               "line": 17,
               "column": 76,
-              "offset": 550
+              "offset": 534
             },
             "end": {
               "line": 19,
               "column": 13,
-              "offset": 597
+              "offset": 579
             }
           },
           "kind": "text"
@@ -219,7 +219,7 @@
             "end": {
               "line": 5,
               "column": 10,
-              "offset": 98
+              "offset": 94
             }
           },
           "kind": "documentSymbol"
@@ -235,7 +235,7 @@
             "end": {
               "line": 5,
               "column": 1,
-              "offset": 89
+              "offset": 85
             }
           },
           "kind": "block"
@@ -246,12 +246,12 @@
             "start": {
               "line": 2,
               "column": 1,
-              "offset": 16
+              "offset": 15
             },
             "end": {
               "line": 4,
               "column": 2,
-              "offset": 87
+              "offset": 84
             }
           },
           "kind": "statement"
@@ -281,12 +281,12 @@
         "start": {
           "line": 17,
           "column": 60,
-          "offset": 534
+          "offset": 518
         },
         "end": {
           "line": 17,
           "column": 74,
-          "offset": 548
+          "offset": 532
         }
       }
     },
@@ -297,12 +297,12 @@
         "start": {
           "line": 2,
           "column": 10,
-          "offset": 25
+          "offset": 24
         },
         "end": {
           "line": 2,
           "column": 24,
-          "offset": 39
+          "offset": 38
         }
       }
     }
