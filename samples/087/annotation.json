@@ -1154,7 +1154,7 @@
     },
     {
       "id": "a21",
-      "ownerId": "s14",
+      "ownerId": "s13",
       "range": {
         "start": {
           "line": 30,
@@ -1692,6 +1692,26 @@
       "type": "resource",
       "from": "a1",
       "to": "r1"
+    },
+    {
+      "type": "support",
+      "from": "a11",
+      "to": "a16"
+    },
+    {
+      "type": "support",
+      "from": "a12",
+      "to": "a18"
+    },
+    {
+      "type": "support",
+      "from": "a10",
+      "to": "a20"
+    },
+    {
+      "type": "support",
+      "from": "a13",
+      "to": "a21"
     }
   ]
 }

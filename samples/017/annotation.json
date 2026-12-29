@@ -2094,6 +2094,11 @@
       "type": "style-match",
       "from": "a31",
       "to": "a41"
+    },
+    {
+      "type": "support",
+      "from": "a4",
+      "to": "a8"
     }
   ]
 }

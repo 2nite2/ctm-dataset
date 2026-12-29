@@ -841,6 +841,11 @@
       "type": "resource",
       "from": "a3",
       "to": "r3"
+    },
+    {
+      "type": "support",
+      "from": "a11",
+      "to": "a12"
     }
   ]
 }

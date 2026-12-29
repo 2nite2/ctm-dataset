@@ -709,6 +709,11 @@
       "type": "resource",
       "from": "a4",
       "to": "r4"
+    },
+    {
+      "type": "support",
+      "from": "a5",
+      "to": "a11"
     }
   ]
 }

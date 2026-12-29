@@ -1799,6 +1799,16 @@
       "type": "mapping",
       "from": "a36",
       "to": "a11"
+    },
+    {
+      "type": "support",
+      "from": "a9",
+      "to": "a27"
+    },
+    {
+      "type": "support",
+      "from": "a9",
+      "to": "a28"
     }
   ]
 }

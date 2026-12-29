@@ -893,6 +893,21 @@
       "type": "resource",
       "from": "a3",
       "to": "r3"
+    },
+    {
+      "type": "support",
+      "from": "a4",
+      "to": "a10"
+    },
+    {
+      "type": "support",
+      "from": "a4",
+      "to": "a11"
+    },
+    {
+      "type": "support",
+      "from": "a4",
+      "to": "a12"
     }
   ]
 }

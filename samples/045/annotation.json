@@ -489,22 +489,6 @@
           "offset": 632
         }
       }
-    },
-    {
-      "id": "a7",
-      "ownerId": "s3",
-      "range": {
-        "start": {
-          "line": 2,
-          "column": 1,
-          "offset": 16
-        },
-        "end": {
-          "line": 2,
-          "column": 12,
-          "offset": 27
-        }
-      }
     }
   ],
   "resources": [
@@ -539,11 +523,6 @@
       "type": "binding",
       "from": "a6",
       "to": "a1"
-    },
-    {
-      "type": "support",
-      "from": "a1",
-      "to": "a7"
     }
   ]
 }

@@ -2404,6 +2404,21 @@
       "type": "resource",
       "from": "a62",
       "to": "r5"
+    },
+    {
+      "type": "support",
+      "from": "a7",
+      "to": "a30"
+    },
+    {
+      "type": "support",
+      "from": "a7",
+      "to": "a31"
+    },
+    {
+      "type": "support",
+      "from": "a8",
+      "to": "a25"
     }
   ]
 }

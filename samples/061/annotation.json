@@ -1653,22 +1653,6 @@
           "offset": 37
         }
       }
-    },
-    {
-      "id": "a33",
-      "ownerId": "s5",
-      "range": {
-        "start": {
-          "line": 4,
-          "column": 15,
-          "offset": 108
-        },
-        "end": {
-          "line": 4,
-          "column": 26,
-          "offset": 119
-        }
-      }
     }
   ],
   "resources": [
@@ -1808,11 +1792,6 @@
       "type": "resource",
       "from": "a2",
       "to": "r1"
-    },
-    {
-      "type": "support",
-      "from": "a7",
-      "to": "a33"
     }
   ]
 }

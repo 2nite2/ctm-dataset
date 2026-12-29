@@ -365,38 +365,6 @@
           "offset": 359
         }
       }
-    },
-    {
-      "id": "a3",
-      "ownerId": "s3",
-      "range": {
-        "start": {
-          "line": 2,
-          "column": 1,
-          "offset": 26
-        },
-        "end": {
-          "line": 2,
-          "column": 12,
-          "offset": 37
-        }
-      }
-    },
-    {
-      "id": "a4",
-      "ownerId": "s3",
-      "range": {
-        "start": {
-          "line": 2,
-          "column": 13,
-          "offset": 38
-        },
-        "end": {
-          "line": 4,
-          "column": 2,
-          "offset": 59
-        }
-      }
     }
   ],
   "resources": [
@@ -411,11 +379,6 @@
       "type": "binding",
       "from": "a2",
       "to": "a1"
-    },
-    {
-      "type": "support",
-      "from": "a3",
-      "to": "a4"
     }
   ]
 }

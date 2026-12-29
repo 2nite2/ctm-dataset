@@ -1389,6 +1389,11 @@
       "type": "reference",
       "from": "a38",
       "to": "a27"
+    },
+    {
+      "type": "support",
+      "from": "a6",
+      "to": "a24"
     }
   ]
 }

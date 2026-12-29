@@ -3199,6 +3199,21 @@
       "type": "resource",
       "from": "a73",
       "to": "r6"
+    },
+    {
+      "type": "support",
+      "from": "a5",
+      "to": "a24"
+    },
+    {
+      "type": "support",
+      "from": "a7",
+      "to": "a31"
+    },
+    {
+      "type": "support",
+      "from": "a7",
+      "to": "a29"
     }
   ]
 }
