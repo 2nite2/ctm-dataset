@@ -1756,16 +1756,6 @@
       "to": "a9"
     },
     {
-      "type": "reference",
-      "from": "a32",
-      "to": "a9"
-    },
-    {
-      "type": "reference",
-      "from": "a36",
-      "to": "a11"
-    },
-    {
       "type": "resource",
       "from": "a46",
       "to": "r1"

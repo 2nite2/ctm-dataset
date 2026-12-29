@@ -469,7 +469,7 @@
       "to": "r2"
     },
     {
-      "type": "reference",
+      "type": "mapping",
       "from": "a4",
       "to": "a1"
     },

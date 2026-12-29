@@ -1312,16 +1312,6 @@
       "to": "a2"
     },
     {
-      "type": "reference",
-      "from": "a18",
-      "to": "a2"
-    },
-    {
-      "type": "reference",
-      "from": "a19",
-      "to": "a3"
-    },
-    {
       "type": "resource",
       "from": "a1",
       "to": "r1"

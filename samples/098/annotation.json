@@ -231,11 +231,6 @@
       "type": "resource",
       "from": "a1",
       "to": "r1"
-    },
-    {
-      "type": "mapping",
-      "from": "a1",
-      "to": "a4"
     }
   ]
 }

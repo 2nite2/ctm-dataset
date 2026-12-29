@@ -1810,11 +1810,6 @@
       "to": "r1"
     },
     {
-      "type": "mapping",
-      "from": "a15",
-      "to": "a30"
-    },
-    {
       "type": "support",
       "from": "a7",
       "to": "a33"

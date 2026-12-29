@@ -527,21 +527,6 @@
       "to": "r2"
     },
     {
-      "type": "mapping",
-      "from": "a1",
-      "to": "a11"
-    },
-    {
-      "type": "mapping",
-      "from": "a2",
-      "to": "a12"
-    },
-    {
-      "type": "mapping",
-      "from": "a7",
-      "to": "a4"
-    },
-    {
       "type": "reference",
       "from": "a13",
       "to": "a7"

@@ -1737,16 +1737,6 @@
       "to": "r5"
     },
     {
-      "type": "mapping",
-      "from": "a4",
-      "to": "a40"
-    },
-    {
-      "type": "mapping",
-      "from": "a5",
-      "to": "a41"
-    },
-    {
       "type": "binding",
       "from": "a42",
       "to": "a28"

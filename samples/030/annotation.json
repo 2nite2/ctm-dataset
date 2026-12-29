@@ -2666,21 +2666,6 @@
       "to": "a3"
     },
     {
-      "type": "reference",
-      "from": "a31",
-      "to": "a4"
-    },
-    {
-      "type": "reference",
-      "from": "a33",
-      "to": "a5"
-    },
-    {
-      "type": "reference",
-      "from": "a35",
-      "to": "a6"
-    },
-    {
       "type": "resource",
       "from": "a64",
       "to": "r1"
@@ -2711,21 +2696,6 @@
       "to": "a6"
     },
     {
-      "type": "mapping",
-      "from": "a40",
-      "to": "a15"
-    },
-    {
-      "type": "mapping",
-      "from": "a50",
-      "to": "a16"
-    },
-    {
-      "type": "mapping",
-      "from": "a3",
-      "to": "a17"
-    },
-    {
       "type": "reference",
       "from": "a72",
       "to": "a73"
@@ -2739,26 +2709,6 @@
       "type": "reference",
       "from": "a76",
       "to": "a77"
-    },
-    {
-      "type": "mapping",
-      "from": "a7",
-      "to": "a65"
-    },
-    {
-      "type": "mapping",
-      "from": "a8",
-      "to": "a66"
-    },
-    {
-      "type": "mapping",
-      "from": "a9",
-      "to": "a67"
-    },
-    {
-      "type": "mapping",
-      "from": "a10",
-      "to": "a68"
     }
   ]
 }

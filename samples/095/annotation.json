@@ -974,11 +974,6 @@
       "to": "r1"
     },
     {
-      "type": "mapping",
-      "from": "a8",
-      "to": "a10"
-    },
-    {
       "type": "style-match",
       "from": "a11",
       "to": "a12"

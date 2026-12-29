@@ -623,16 +623,6 @@
       "type": "resource",
       "from": "a2",
       "to": "r6"
-    },
-    {
-      "type": "mapping",
-      "from": "a1",
-      "to": "a8"
-    },
-    {
-      "type": "mapping",
-      "from": "a2",
-      "to": "a11"
     }
   ]
 }

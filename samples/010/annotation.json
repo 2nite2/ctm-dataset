@@ -1172,11 +1172,6 @@
     },
     {
       "type": "reference",
-      "from": "a7",
-      "to": "a2"
-    },
-    {
-      "type": "reference",
       "from": "a14",
       "to": "a9"
     },

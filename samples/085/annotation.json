@@ -3976,7 +3976,7 @@
       "to": "a35"
     },
     {
-      "type": "binding",
+      "type": "reference",
       "from": "a66",
       "to": "a67"
     },
@@ -3986,7 +3986,7 @@
       "to": "a23"
     },
     {
-      "type": "binding",
+      "type": "reference",
       "from": "a69",
       "to": "a16"
     },
@@ -3996,7 +3996,7 @@
       "to": "a24"
     },
     {
-      "type": "binding",
+      "type": "reference",
       "from": "a71",
       "to": "a72"
     },

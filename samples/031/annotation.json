@@ -806,11 +806,6 @@
       "to": "a2"
     },
     {
-      "type": "reference",
-      "from": "a7",
-      "to": "a3"
-    },
-    {
       "type": "resource",
       "from": "a11",
       "to": "r1"

@@ -1266,21 +1266,6 @@
       "type": "resource",
       "from": "a3",
       "to": "r3"
-    },
-    {
-      "type": "mapping",
-      "from": "a1",
-      "to": "a14"
-    },
-    {
-      "type": "mapping",
-      "from": "a2",
-      "to": "a15"
-    },
-    {
-      "type": "mapping",
-      "from": "a3",
-      "to": "a16"
     }
   ]
 }

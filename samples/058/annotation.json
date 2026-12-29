@@ -4122,11 +4122,6 @@
       "to": "r9"
     },
     {
-      "type": "mapping",
-      "from": "a27",
-      "to": "a56"
-    },
-    {
       "type": "reference",
       "from": "a125",
       "to": "a126"
@@ -4135,11 +4130,6 @@
       "type": "reference",
       "from": "a127",
       "to": "a126"
-    },
-    {
-      "type": "mapping",
-      "from": "a34",
-      "to": "a128"
     },
     {
       "type": "reference",

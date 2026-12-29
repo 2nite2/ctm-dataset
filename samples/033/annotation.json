@@ -1849,6 +1849,134 @@
           "offset": 3194
         }
       }
+    },
+    {
+      "id": "a52",
+      "ownerId": "u8",
+      "range": {
+        "start": {
+          "line": 12,
+          "column": 21,
+          "offset": 362
+        },
+        "end": {
+          "line": 12,
+          "column": 30,
+          "offset": 371
+        }
+      }
+    },
+    {
+      "id": "a53",
+      "ownerId": "u11",
+      "range": {
+        "start": {
+          "line": 17,
+          "column": 15,
+          "offset": 496
+        },
+        "end": {
+          "line": 17,
+          "column": 24,
+          "offset": 505
+        }
+      }
+    },
+    {
+      "id": "a54",
+      "ownerId": "u13",
+      "range": {
+        "start": {
+          "line": 36,
+          "column": 21,
+          "offset": 915
+        },
+        "end": {
+          "line": 36,
+          "column": 31,
+          "offset": 925
+        }
+      }
+    },
+    {
+      "id": "a55",
+      "ownerId": "u16",
+      "range": {
+        "start": {
+          "line": 41,
+          "column": 15,
+          "offset": 1051
+        },
+        "end": {
+          "line": 41,
+          "column": 25,
+          "offset": 1061
+        }
+      }
+    },
+    {
+      "id": "a56",
+      "ownerId": "u18",
+      "range": {
+        "start": {
+          "line": 60,
+          "column": 21,
+          "offset": 1473
+        },
+        "end": {
+          "line": 60,
+          "column": 29,
+          "offset": 1481
+        }
+      }
+    },
+    {
+      "id": "a57",
+      "ownerId": "u21",
+      "range": {
+        "start": {
+          "line": 65,
+          "column": 15,
+          "offset": 1605
+        },
+        "end": {
+          "line": 65,
+          "column": 23,
+          "offset": 1613
+        }
+      }
+    },
+    {
+      "id": "a58",
+      "ownerId": "u23",
+      "range": {
+        "start": {
+          "line": 85,
+          "column": 16,
+          "offset": 2050
+        },
+        "end": {
+          "line": 85,
+          "column": 30,
+          "offset": 2064
+        }
+      }
+    },
+    {
+      "id": "a59",
+      "ownerId": "u25",
+      "range": {
+        "start": {
+          "line": 90,
+          "column": 15,
+          "offset": 2201
+        },
+        "end": {
+          "line": 90,
+          "column": 29,
+          "offset": 2215
+        }
+      }
     }
   ],
   "resources": [
@@ -2040,21 +2168,6 @@
       "to": "a7"
     },
     {
-      "type": "reference",
-      "from": "a24",
-      "to": "a4"
-    },
-    {
-      "type": "reference",
-      "from": "a25",
-      "to": "a5"
-    },
-    {
-      "type": "reference",
-      "from": "a37",
-      "to": "a8"
-    },
-    {
       "type": "resource",
       "from": "a43",
       "to": "r1"
@@ -2088,6 +2201,26 @@
       "type": "mapping",
       "from": "a37",
       "to": "a8"
+    },
+    {
+      "type": "reference",
+      "from": "a52",
+      "to": "a53"
+    },
+    {
+      "type": "reference",
+      "from": "a54",
+      "to": "a55"
+    },
+    {
+      "type": "reference",
+      "from": "a56",
+      "to": "a57"
+    },
+    {
+      "type": "reference",
+      "from": "a58",
+      "to": "a59"
     }
   ]
 }

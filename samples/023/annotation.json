@@ -676,11 +676,6 @@
       "to": "r2"
     },
     {
-      "type": "reference",
-      "from": "a11",
-      "to": "a4"
-    },
-    {
       "type": "resource",
       "from": "a1",
       "to": "r1"

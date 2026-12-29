@@ -1511,16 +1511,6 @@
     },
     {
       "type": "mapping",
-      "from": "a12",
-      "to": "a26"
-    },
-    {
-      "type": "mapping",
-      "from": "a13",
-      "to": "a27"
-    },
-    {
-      "type": "mapping",
       "from": "a16",
       "to": "a17"
     },

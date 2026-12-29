@@ -2541,11 +2541,6 @@
       "to": "r1"
     },
     {
-      "type": "reference",
-      "from": "a3",
-      "to": "a1"
-    },
-    {
       "type": "resource",
       "from": "a17",
       "to": "r1"
