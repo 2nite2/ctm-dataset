@@ -259,22 +259,6 @@
       }
     },
     {
-      "id": "a6",
-      "ownerId": "s3",
-      "range": {
-        "start": {
-          "line": 2,
-          "column": 34,
-          "offset": 58
-        },
-        "end": {
-          "line": 2,
-          "column": 40,
-          "offset": 64
-        }
-      }
-    },
-    {
       "id": "a7",
       "ownerId": "u6",
       "range": {
@@ -370,6 +354,11 @@
       "type": "reference",
       "from": "a1",
       "to": "a9"
+    },
+    {
+      "type": "resource",
+      "from": "a7",
+      "to": "r3"
     }
   ]
 }

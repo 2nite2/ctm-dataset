@@ -1313,54 +1313,6 @@
       }
     },
     {
-      "id": "a20",
-      "ownerId": "c16",
-      "range": {
-        "start": {
-          "line": 47,
-          "column": 1,
-          "offset": 832
-        },
-        "end": {
-          "line": 47,
-          "column": 2,
-          "offset": 833
-        }
-      }
-    },
-    {
-      "id": "a21",
-      "ownerId": "c20",
-      "range": {
-        "start": {
-          "line": 53,
-          "column": 1,
-          "offset": 901
-        },
-        "end": {
-          "line": 53,
-          "column": 8,
-          "offset": 908
-        }
-      }
-    },
-    {
-      "id": "a22",
-      "ownerId": "c24",
-      "range": {
-        "start": {
-          "line": 59,
-          "column": 1,
-          "offset": 988
-        },
-        "end": {
-          "line": 59,
-          "column": 21,
-          "offset": 1008
-        }
-      }
-    },
-    {
       "id": "a23",
       "ownerId": "c28",
       "range": {
@@ -1373,22 +1325,6 @@
           "line": 65,
           "column": 5,
           "offset": 1105
-        }
-      }
-    },
-    {
-      "id": "a24",
-      "ownerId": "c30",
-      "range": {
-        "start": {
-          "line": 69,
-          "column": 3,
-          "offset": 1139
-        },
-        "end": {
-          "line": 69,
-          "column": 4,
-          "offset": 1140
         }
       }
     },
@@ -1518,6 +1454,46 @@
       "type": "resource",
       "from": "a17",
       "to": "r6"
+    },
+    {
+      "type": "resource",
+      "from": "a7",
+      "to": "r5"
+    },
+    {
+      "type": "resource",
+      "from": "a9",
+      "to": "r5"
+    },
+    {
+      "type": "resource",
+      "from": "a11",
+      "to": "r5"
+    },
+    {
+      "type": "style-match",
+      "from": "a6",
+      "to": "a23"
+    },
+    {
+      "type": "style-match",
+      "from": "a8",
+      "to": "a19"
+    },
+    {
+      "type": "style-match",
+      "from": "a8",
+      "to": "a23"
+    },
+    {
+      "type": "style-match",
+      "from": "a10",
+      "to": "a19"
+    },
+    {
+      "type": "style-match",
+      "from": "a10",
+      "to": "a23"
     }
   ]
 }

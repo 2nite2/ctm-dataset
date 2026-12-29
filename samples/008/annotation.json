@@ -120,5 +120,11 @@
       "path": "vue-router@4.0.12"
     }
   ],
-  "relations": []
+  "relations": [
+    {
+      "type": "resource",
+      "from": "a1",
+      "to": "r1"
+    }
+  ]
 }

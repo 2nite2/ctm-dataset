@@ -1244,6 +1244,11 @@
       "type": "mapping",
       "from": "a7",
       "to": "a2"
+    },
+    {
+      "type": "resource",
+      "from": "a22",
+      "to": "r4"
     }
   ]
 }

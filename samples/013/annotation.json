@@ -1025,22 +1025,6 @@
       }
     },
     {
-      "id": "a8",
-      "ownerId": "s3",
-      "range": {
-        "start": {
-          "line": 13,
-          "column": 44,
-          "offset": 434
-        },
-        "end": {
-          "line": 13,
-          "column": 60,
-          "offset": 450
-        }
-      }
-    },
-    {
       "id": "a9",
       "ownerId": "s9",
       "range": {
@@ -1057,22 +1041,6 @@
       }
     },
     {
-      "id": "a10",
-      "ownerId": "s4",
-      "range": {
-        "start": {
-          "line": 14,
-          "column": 42,
-          "offset": 498
-        },
-        "end": {
-          "line": 14,
-          "column": 56,
-          "offset": 512
-        }
-      }
-    },
-    {
       "id": "a11",
       "ownerId": "s10",
       "range": {
@@ -1085,22 +1053,6 @@
           "line": 21,
           "column": 23,
           "offset": 694
-        }
-      }
-    },
-    {
-      "id": "a12",
-      "ownerId": "s5",
-      "range": {
-        "start": {
-          "line": 15,
-          "column": 48,
-          "offset": 566
-        },
-        "end": {
-          "line": 15,
-          "column": 68,
-          "offset": 586
         }
       }
     },

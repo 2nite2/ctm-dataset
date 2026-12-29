@@ -4029,6 +4029,16 @@
       "type": "resource",
       "from": "a80",
       "to": "r6"
+    },
+    {
+      "type": "style-match",
+      "from": "a15",
+      "to": "a53"
+    },
+    {
+      "type": "style-match",
+      "from": "a18",
+      "to": "a53"
     }
   ]
 }

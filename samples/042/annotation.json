@@ -571,22 +571,6 @@
       }
     },
     {
-      "id": "a12",
-      "ownerId": "s3",
-      "range": {
-        "start": {
-          "line": 2,
-          "column": 34,
-          "offset": 58
-        },
-        "end": {
-          "line": 2,
-          "column": 42,
-          "offset": 66
-        }
-      }
-    },
-    {
       "id": "a13",
       "ownerId": "u8",
       "range": {

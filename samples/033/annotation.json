@@ -1600,13 +1600,13 @@
       "range": {
         "start": {
           "line": 160,
-          "column": 31,
-          "offset": 3587
+          "column": 30,
+          "offset": 3586
         },
         "end": {
           "line": 160,
-          "column": 38,
-          "offset": 3594
+          "column": 39,
+          "offset": 3595
         }
       }
     },
@@ -1994,6 +1994,11 @@
       "id": "r3",
       "type": "package",
       "path": "vue-router"
+    },
+    {
+      "id": "r4",
+      "type": "project-file",
+      "path": "src/store/index.js"
     }
   ],
   "relations": [
@@ -2221,6 +2226,11 @@
       "type": "reference",
       "from": "a58",
       "to": "a59"
+    },
+    {
+      "type": "resource",
+      "from": "a36",
+      "to": "r4"
     }
   ]
 }

@@ -3180,6 +3180,21 @@
       "type": "style-match",
       "from": "a18",
       "to": "a79"
+    },
+    {
+      "type": "mapping",
+      "from": "a34",
+      "to": "a35"
+    },
+    {
+      "type": "mapping",
+      "from": "a36",
+      "to": "a37"
+    },
+    {
+      "type": "mapping",
+      "from": "a38",
+      "to": "a39"
     }
   ]
 }

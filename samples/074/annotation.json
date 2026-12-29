@@ -2247,22 +2247,6 @@
       }
     },
     {
-      "id": "a33",
-      "ownerId": "s10",
-      "range": {
-        "start": {
-          "line": 10,
-          "column": 42,
-          "offset": 422
-        },
-        "end": {
-          "line": 10,
-          "column": 56,
-          "offset": 436
-        }
-      }
-    },
-    {
       "id": "a34",
       "ownerId": "s24",
       "range": {

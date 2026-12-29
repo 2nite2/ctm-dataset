@@ -1427,22 +1427,6 @@
       }
     },
     {
-      "id": "a18",
-      "ownerId": "s5",
-      "range": {
-        "start": {
-          "line": 153,
-          "column": 23,
-          "offset": 3526
-        },
-        "end": {
-          "line": 153,
-          "column": 29,
-          "offset": 3532
-        }
-      }
-    },
-    {
       "id": "a19",
       "ownerId": "s9",
       "range": {
@@ -1624,13 +1608,13 @@
       "range": {
         "start": {
           "line": 164,
-          "column": 23,
-          "offset": 3705
+          "column": 22,
+          "offset": 3704
         },
         "end": {
           "line": 164,
-          "column": 33,
-          "offset": 3715
+          "column": 34,
+          "offset": 3716
         }
       }
     },
@@ -1656,13 +1640,13 @@
       "range": {
         "start": {
           "line": 167,
-          "column": 23,
-          "offset": 3812
+          "column": 22,
+          "offset": 3811
         },
         "end": {
           "line": 167,
-          "column": 40,
-          "offset": 3829
+          "column": 41,
+          "offset": 3830
         }
       }
     },
@@ -1688,13 +1672,13 @@
       "range": {
         "start": {
           "line": 170,
-          "column": 23,
-          "offset": 3928
+          "column": 22,
+          "offset": 3927
         },
         "end": {
           "line": 170,
-          "column": 42,
-          "offset": 3947
+          "column": 43,
+          "offset": 3948
         }
       }
     },
@@ -2407,6 +2391,11 @@
       "id": "r4",
       "type": "package",
       "path": "vue-router"
+    },
+    {
+      "id": "r5",
+      "type": "project-file",
+      "path": "src/store/index.js"
     }
   ],
   "relations": [
@@ -2709,6 +2698,21 @@
       "type": "reference",
       "from": "a76",
       "to": "a77"
+    },
+    {
+      "type": "resource",
+      "from": "a30",
+      "to": "r5"
+    },
+    {
+      "type": "resource",
+      "from": "a32",
+      "to": "r5"
+    },
+    {
+      "type": "resource",
+      "from": "a34",
+      "to": "r5"
     }
   ]
 }

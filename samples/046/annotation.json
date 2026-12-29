@@ -319,38 +319,6 @@
       }
     },
     {
-      "id": "a5",
-      "ownerId": "s3",
-      "range": {
-        "start": {
-          "line": 2,
-          "column": 35,
-          "offset": 49
-        },
-        "end": {
-          "line": 2,
-          "column": 47,
-          "offset": 61
-        }
-      }
-    },
-    {
-      "id": "a6",
-      "ownerId": "s4",
-      "range": {
-        "start": {
-          "line": 3,
-          "column": 32,
-          "offset": 98
-        },
-        "end": {
-          "line": 3,
-          "column": 47,
-          "offset": 113
-        }
-      }
-    },
-    {
       "id": "a7",
       "ownerId": "u8",
       "range": {

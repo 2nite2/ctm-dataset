@@ -1452,6 +1452,11 @@
       "type": "resource",
       "from": "a9",
       "to": "r2"
+    },
+    {
+      "type": "resource",
+      "from": "a34",
+      "to": "r3"
     }
   ]
 }

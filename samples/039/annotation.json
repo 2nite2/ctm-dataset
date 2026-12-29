@@ -311,54 +311,6 @@
       }
     },
     {
-      "id": "a7",
-      "ownerId": "s3",
-      "range": {
-        "start": {
-          "line": 2,
-          "column": 24,
-          "offset": 48
-        },
-        "end": {
-          "line": 2,
-          "column": 31,
-          "offset": 55
-        }
-      }
-    },
-    {
-      "id": "a8",
-      "ownerId": "s4",
-      "range": {
-        "start": {
-          "line": 3,
-          "column": 25,
-          "offset": 86
-        },
-        "end": {
-          "line": 3,
-          "column": 33,
-          "offset": 94
-        }
-      }
-    },
-    {
-      "id": "a9",
-      "ownerId": "s5",
-      "range": {
-        "start": {
-          "line": 4,
-          "column": 24,
-          "offset": 124
-        },
-        "end": {
-          "line": 4,
-          "column": 31,
-          "offset": 131
-        }
-      }
-    },
-    {
       "id": "a10",
       "ownerId": "s3",
       "range": {

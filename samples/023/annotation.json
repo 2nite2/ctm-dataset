@@ -699,6 +699,16 @@
       "type": "mapping",
       "from": "a11",
       "to": "a4"
+    },
+    {
+      "type": "resource",
+      "from": "a18",
+      "to": "r2"
+    },
+    {
+      "type": "reference",
+      "from": "a14",
+      "to": "a13"
     }
   ]
 }
